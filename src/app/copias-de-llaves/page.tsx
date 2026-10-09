@@ -20,6 +20,7 @@ export default function CopiasPage() {
       icon="⚙️"
       title="Copias de Llaves"
       subtitle="Duplicados de precisión en el acto. Llaves doble paleta, codificadas y llaveros magnéticos."
+      whatsappMessage="Hola! Me contacto para hacer copias de llaves. ¿Me podrían decir precio y disponibilidad?"
       image="/carousel-copias.webp"
     >
       <h2 className="text-2xl md:text-3xl font-bold text-perez-blue uppercase tracking-tighter mb-6">

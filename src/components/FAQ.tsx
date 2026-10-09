@@ -17,12 +17,12 @@ const faqs = [
   {
     pregunta: "¿Cuánto tardan en llegar?",
     respuesta:
-      "Dependiendo de la zona, llegamos en 15 a 40 minutos. Cubrimos Centro América, Alta Córdoba, General Bustos, Nueva Córdoba, Alberdi, San Vicente, Jardín, Güemes y todos los barrios de Córdoba Capital.",
+      "Dependiendo de la zona, llegamos en 15 a 40 minutos. Cubrimos Centro América, Alta Córdoba, General Bustos, Nueva Córdoba, Alberdi, Panamericano, Residencial America, Güemes, General Paz y todos los barrios de Córdoba Capital.",
   },
   {
     pregunta: "¿Hacen copias de llaves doble paleta?",
     respuesta:
-      "Sí, realizamos copias de llaves doble paleta, multipunto, codificadas, con chip y llaveros magnéticos para edificios. Trabajamos con equipamiento de precisión y verificamos cada copia antes de entregarla.",
+      "Sí, realizamos copias de llaves doble paleta, Candado, de Moto y llaveros magnéticos para edificios. Trabajamos con equipamiento de precisión y verificamos cada copia antes de entregarla.",
   },
   {
     pregunta: "¿Con qué marcas de cerraduras trabajan?",

@@ -20,6 +20,7 @@ export default function AperturasPage() {
       icon="🔑"
       title="Aperturas 24hs"
       subtitle="Llegamos rápido a donde estés. Aperturas residenciales, comerciales y vehiculares sin daños."
+      whatsappMessage="Hola! Me contacto por una apertura de urgencia. Necesito abrir una puerta / vehículo. ¿Pueden venir? Estoy en la zona de: "
       image="/carousel-urgencias.webp"
     >
       <h2 className="text-2xl md:text-3xl font-bold text-perez-blue uppercase tracking-tighter mb-6">

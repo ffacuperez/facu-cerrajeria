@@ -89,7 +89,7 @@ export default function Testimonios() {
           </p>
           <div className="h-1 w-16 bg-perez-gold mx-auto mt-6 mb-10"></div>
           <a
-            href={GOOGLE_REVIEW_URL}
+            href="https://g.page/r/CXu7XX-0VjRlEBM/review"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-perez-blue text-white font-bold py-4 px-10 hover:bg-slate-800 transition-all uppercase text-xs tracking-widest shadow-lg"

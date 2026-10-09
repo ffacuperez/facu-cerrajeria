@@ -8,6 +8,7 @@ interface ServicePageLayoutProps {
   title: string;
   subtitle: string;
   image: string;
+  whatsappMessage: string;
   children: React.ReactNode;
 }
 
@@ -16,8 +17,11 @@ export default function ServicePageLayout({
   title,
   subtitle,
   image,
+  whatsappMessage,
   children,
 }: ServicePageLayoutProps) {
+  const whatsappHref = `https://wa.me/543518148211?text=${encodeURIComponent(whatsappMessage)}`;
+
   return (
     <div className="min-h-screen">
       <Navbar />
@@ -58,7 +62,7 @@ export default function ServicePageLayout({
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://wa.me/543518148211"
+              href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-perez-blue text-white font-bold py-4 px-10 hover:bg-slate-800 transition-all uppercase text-xs tracking-widest shadow-lg inline-block"
@@ -82,7 +86,7 @@ export default function ServicePageLayout({
       </section>
 
       <Footer />
-      <WhatsAppBubble />
+      <WhatsAppBubble message={whatsappMessage} />
     </div>
   );
 }

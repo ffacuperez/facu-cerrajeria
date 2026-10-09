@@ -20,6 +20,7 @@ export default function CerradurasPage() {
       icon="🛡️"
       title="Cambio de Cerraduras"
       subtitle="Cambio de combinación e instalación de cerraduras de seguridad para tu tranquilidad."
+      whatsappMessage="Hola! Me contacto para consultar por un cambio de cerradura o de combinación. ¿Me podrían pasar un presupuesto?"
       image="/carousel-cerradura.webp"
     >
       <h2 className="text-2xl md:text-3xl font-bold text-perez-blue uppercase tracking-tighter mb-6">
