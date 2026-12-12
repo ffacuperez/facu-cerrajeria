@@ -69,6 +69,7 @@ export default function Contacto() {
           {/* Columna del Mapa */}
           <div className="h-[450px] w-full border-[12px] border-perez-silver-light shadow-2xl overflow-hidden">
             <iframe 
+              title="Ubicación de Cerrajería Pérez en Google Maps"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6812.880152252613!2d-64.17638748366514!3d-31.37442701458443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94329916d9ee4ec5%3A0x653456b47f5dbb7b!2sCerrajeria!5e0!3m2!1ses-419!2sar!4v1773436503134!5m2!1ses-419!2sar"
               className="w-full h-full grayscale hover:grayscale-0 transition-all duration-700"
               style={{ border: 0 }} 
