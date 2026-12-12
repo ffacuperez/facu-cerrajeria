@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import Image from 'next/image';
 
 const slides = [
   {
@@ -72,6 +73,9 @@ export default function HeroCarousel() {
       onTouchEnd={handleTouchEnd}
     >
       
+      {/* Título principal para Google y lectores de pantalla (no cambia el diseño) */}
+      <h1 className="sr-only">Cerrajería en Córdoba: cerrajero 24 horas a domicilio</h1>
+
       {/* Contenedor de Imágenes con Transición de Opacidad */}
       {slides.map((slide, index) => (
         <div
@@ -79,20 +83,25 @@ export default function HeroCarousel() {
           className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
             index === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0"
           }`}
-          style={{
-            backgroundImage: `url(${slide.url})`,
-            backgroundPosition: 'center 35%',
-            backgroundSize: 'cover',
-          }}
         >
+          <Image
+            src={slide.url}
+            alt=""
+            fill
+            sizes="100vw"
+            quality={70}
+            priority={index === 0}
+            className="object-cover"
+            style={{ objectPosition: 'center 35%' }}
+          />
           {/* Overlay y Textos Alineados a la Izquierda */}
           <div className="absolute inset-0 bg-black/60 flex flex-col items-start justify-center px-6 md:px-24">
             <div className={`max-w-3xl transition-all duration-1000 delay-300 transform ${
               index === currentIndex ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
             }`}>
-              <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 uppercase tracking-tighter drop-shadow-2xl">
+              <h2 className="text-white text-5xl md:text-7xl font-bold mb-5 uppercase tracking-tighter drop-shadow-2xl">
                 {slide.title}
-              </h1>
+              </h2>
               <p className="text-perez-silver text-xl md:text-2xl font-light italic max-w-xl drop-shadow-lg">
                 {slide.subtitle}
               </p>

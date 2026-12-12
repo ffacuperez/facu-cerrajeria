@@ -1,5 +1,6 @@
 // src/components/Navbar.tsx
 import React from 'react';
+import Image from 'next/image';
 
 const Navbar = () => {
   return (
@@ -8,7 +9,7 @@ const Navbar = () => {
       {/* Logo */}
       <div className="flex items-center">
         <a href="#inicio" className="transition-transform hover:scale-105">
-          <img src="/logo-perez.png" alt="Logo" className="h-12 md:h-14 w-auto object-contain" />
+          <Image src="/logo-perez.png" alt="Cerrajería Pérez" width={1752} height={608} sizes="200px" priority className="h-12 md:h-14 w-auto object-contain" />
         </a>
       </div>
 

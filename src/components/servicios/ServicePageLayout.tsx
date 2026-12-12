@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppBubble from "@/components/WhatsappBubble";
@@ -28,9 +29,9 @@ export default function ServicePageLayout({
 
       {/* Hero del servicio */}
       <section
-        className="relative h-[60vh] min-h-[400px] w-full flex items-center bg-cover bg-center"
-        style={{ backgroundImage: `url(${image})` }}
+        className="relative h-[60vh] min-h-[400px] w-full flex items-center overflow-hidden"
       >
+        <Image src={image} alt="" fill sizes="100vw" quality={70} priority className="object-cover object-center" />
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 container mx-auto px-6 md:px-24">
           <span className="text-5xl mb-4 block">{icon}</span>

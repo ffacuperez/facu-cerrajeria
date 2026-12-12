@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 export default function Footer() {
   return (
@@ -8,10 +9,13 @@ export default function Footer() {
           
           {/* Logo y Eslogan */}
           <div className="flex flex-col items-center md:items-start max-w-sm">
-            <img 
-              src="/logo-perez.png" 
-              alt="Pérez Seguridad & Cerrajería" 
-              className="h-20 md:h-24 w-auto mb-6 object-contain" 
+            <Image
+              src="/logo-perez.png"
+              alt="Pérez Seguridad & Cerrajería"
+              width={1752}
+              height={608}
+              sizes="280px"
+              className="h-20 md:h-24 w-auto mb-6 object-contain"
             />
             <p className="text-sm font-light leading-relaxed">
               Servicios integrales de cerrajería y sistemas de seguridad. 
